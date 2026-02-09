@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #eaeaea;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.toolbar {
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+    background: linear-gradient(
+        120deg,
+        #2ed573,   /* verde médio */
+        #1e7f5c    /* verde escuro */
+    );
+    background-size: 300% 300%;
+    animation: greenGradient 4s ease-in-out infinite;
+}
+
+@keyframes greenGradient {
+    0% {
+       background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+#home {
+  position: absolute;
+  top: 7px;
+  left: 10px;
+}
+
+#home a i, #mygithub a i {
+    font-size: 30px;
+    color: white;
+}
+
+#mygithub{
+  position: absolute;
+  top: 7px;
+  right: 10px;
+}
+
+.toolbar input{
+    border-radius: 5px;
+}
+
+.toolbar button{
+    background-color: rgb(255, 255, 255);
+    height: 25px;
+    width: 60px;
+    border-radius: 5px;
+}
+
+canvas {
+    flex: 1;
+    background: white;
+    touch-action: none; /* MUITO importante para celular */
+}
